@@ -1,6 +1,7 @@
 ### Esitatavad ülesanded
 1. [Koodirepositoorium](https://github.com/alajal/veebirakendused)
 2. [Prototüüp](https://github.com/alajal/veebirakendused/tree/master/prototype)
+    * [Google link](https://drive.google.com/folderview?id=0B2xcg67X1hjnYjJsaG0tNEhzSVE&usp=drive_web)
 
 
 ### Muud
