@@ -12,3 +12,4 @@ Esialgne plaan on kasutada: HTML, CSS, Javascript, PHP, PostgreSQL
 
 ### Etapid
 * [[Etapp 1]]
+* [[Etapp 2]]
