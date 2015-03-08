@@ -10,7 +10,7 @@
 5. Javascript-ga lehel muudatuste tegemine
     * Uudised tabi all valides vasakult menüüst lingi, kuvatakse sobiv html element kasutajale ning peidetakse teised. Javascript (jQuery teegi abiga) eemaldab ja lisab vastavatelt elementidelt "display: none" attribuudi.
 
-Koodi seis githubis: https://github.com/alajal/eneta/releases
+Koodi seis githubis: https://github.com/alajal/eneta/tags
 
 ### Muud
 * Muutsime testkeskkonda. Kasutame nüüd Azure't. Link on [esilehel](Home). Tegime "Website with MySQL database".
