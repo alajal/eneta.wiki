@@ -1,4 +1,4 @@
-## Esitatavad võtted:
+### Esitatavad ülesanded:
 1.  Autentimine emailiga ja Facebookiga
 2.  AJAX kasutamine
 3.  Autoriseerimine (st. ainult "meldinutele" kättesaadav funktsionaalsus ja sisu) 
