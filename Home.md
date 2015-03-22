@@ -3,7 +3,8 @@ Käesolev projekt valmib Tartu Ülikooli aine ["Veebirakenduste loomine"](https:
 
 ### Testkeskkond
 Rakendus saab asuma: [http://eneta.azurewebsites.net/](http://eneta.azurewebsites.net/)<br>
-Esialgne plaan on kasutada: HTML, CSS, Javascript, PHP, MySQL
+Esialgne plaan on kasutada: HTML, CSS, Javascript, PHP, MySQL<br>
+[Projekti plaan](https://docs.google.com/spreadsheets/d/1Go0FFtbGkK8RrX5Ejqm5oO5mAyowvdv34pmGSt_YBp8/edit#gid=951000616)
 
 ### Projekti liikmed
 * Anu Lajal
