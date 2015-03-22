@@ -8,4 +8,4 @@
 5. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
 
 ### Muud
-* Kui tundub, et mõni lisatud funktsionaalsus ei tööta, tuleks puhastada _cache_. Browserid kipuvad JS ja CSS faile mitte uuendama. Töötab ka see, kui avada leht _private mode's_.
+* Kui tundub, et mõni lisatud funktsionaalsus ei tööta, tuleks puhastada _cache_. Browserid kipuvad JS ja CSS faile mitte uuendama. Töötab ka see, kui avada leht _private mode's_. Lisaks tundub, et Shift+F5 sunnib ka _cache_ uuendama.
