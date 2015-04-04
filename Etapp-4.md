@@ -4,7 +4,7 @@
 2. Meldimise (log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
     * blabla
 3. Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
-    *blblaa
+    * blabla
 4. AJAX viited (bookmarks) 
     * blabla
 
