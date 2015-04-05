@@ -9,7 +9,7 @@
     * Uudiste lehel kasutatud **window.onhashchange** meetodit. Kui **hash** väärtus muutub, siis kuvatakse sobiv element (teised peidetakse). Samuti kontrollitakse **hash** väärtust lehe laadimisel (s.t. otselingid töötavad ka).
     * Grupid lehel on kasutatud **history.pushState** meetodit, et mingi grupi lingil vajutades muuta URL'i ning meelde jätta muudetud elementi (**#content-col-grupid**). Edasi/tagasi nuppude tugi on tehtud **window.onpopstate** meetodiga - lihtsalt asendatakse elemendi sisu meeles olnud elemendiga. Uue sisu laadimiseks ning otselingi korral kasutatakse AJAX päringut.
 
-Koodi seis Githubis: x
+Koodi seis Githubis: https://github.com/alajal/eneta/releases/tag/Etapp_4
 
 ### Muud
 * ???
