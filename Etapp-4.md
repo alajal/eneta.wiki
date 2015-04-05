@@ -11,6 +11,4 @@
 
 Koodi seis Githubis: https://github.com/alajal/eneta/releases/tag/Etapp_4
 
-### Muud
-* ???
 
