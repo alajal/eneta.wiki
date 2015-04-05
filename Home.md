@@ -9,7 +9,7 @@ Esialgne plaan on kasutada: HTML, CSS, Javascript, PHP, MySQL<br>
 ### Projekti liikmed
 * Anu Lajal
 * Lembit Valgma
-* (Johannes Jürjo)
+* (<s>Johannes Jürjo</s>)
 
 ### Etapid
 * [[Etapp 1]]
