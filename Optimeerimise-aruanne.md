@@ -1,0 +1,1 @@
+Veebirakenduse analüüsimiseks kasutasime Google PageSpeed'i tööriistu.
