@@ -16,4 +16,5 @@ Iga lisandunud kasutaja lisas umbes 4 aktiivset ühendust ning 0.25 päringut se
 Eemaldasin _bootstrap.css_, mida otseselt vaja ei ole. Samuti eemaldasin _reverseAjax_ päringu, mis igat ühendust koormas regulaarse serveri päringuga.
 
 ![](https://github.com/alajal/eneta/blob/master/tests/stress_test/test2_users_loadTime.PNG)
-Optimeerimine erilist tulemust ei andnud (küllap erinevaid faile laetakse paralleelselt ning _bootstrap.css_ eemaldamisest kasu ei olnud). Anomaaliad esinesid küll väiksemal määral, aga see võib olla ka juhus.
+Optimeerimine erilist tulemust ei andnud (küllap erinevaid faile laetakse paralleelselt ning _bootstrap.css_ eemaldamisest kasu ei olnud). Anomaaliad esinesid küll väiksemal määral, aga see võib olla ka juhus.<br>
+Ülejäänud näitajad jäid samuti väga sarnaseks esimese testiga.
