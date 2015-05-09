@@ -1,7 +1,7 @@
 Jõudlustesti läbiviimiseks kasutasime [http://loadimpact.com/](http://loadimpact.com/).
 
 ### Pealeht: 50 kasutajat 5 minuti jooksul
-Alustatakse 1 kasutajaga ning iga 6 sekundi tagant lisandub üks aktiivne kasutaja (_Vitual User_ **VU**).
+Alustatakse 1 kasutajaga ning iga 6 sekundi tagant lisandub üks aktiivne kasutaja (_Vitual User_ **VU**). Iga kasutaja üritab laadida lehte ning siis ootab juhusliku aja (20-40 sekundit).
 ![50 users over 5 minutes](https://github.com/alajal/eneta/blob/master/tests/stress_test/test1_users_loadTime.PNG)
 ![average load times](https://github.com/alajal/eneta/blob/master/tests/stress_test/test1_avg_load_times.PNG)
 
@@ -9,3 +9,5 @@ Nagu näha, jääb keskmine lehekülje laadimise aeg ühe sekundi piiridesse. Pe
 Jooniselt on samuti näha kaks hetke, kus lehekülje laadimise aeg pikeneb oluliselt (2-3 korda). Selgitust sellele anda on väga keeruline, kuna üheski muus näitajas taolist anomaaliat ei esine. Pikem laadimise aeg on aeg-ajalt tuntav ka ise lehekülge kasutades - seega ei tundu, et siin oleks mingi seos kasutajate arvuga või koormusega.
 
 ![50 users 5 mins](https://github.com/alajal/eneta/blob/master/tests/stress_test/testt1_requests_connections.PNG)
+
+Iga lisandunud kasutaja lisas umbes 4 aktiivset ühendust ning 0.25 päringut sekundis. Kasutajate/ühenduste arv ei mõjutanud õnnestunud päringute arvu - testi jooksul ebaõnnestunud päringuid ei esinenud.
