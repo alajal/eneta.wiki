@@ -15,3 +15,6 @@ Lisame testkasutajaga uudise ning kontrollime, kas see uudis kuvatakse õigete p
 
   **Lin_news_statistics**<br>
 Lisame testkasutajaga kaks uudist ning kontrollime, kas uudiste statistika lehel kuvatakse see õigesti.
+
+  **Lin_add_blog**<br>
+Lisame testkasutajaga blogi "testblog". Veendume, et lisatud blogi kuvatakse blogide nimekirjas. Seejärel kustutame loodud blogi, veendume, et blogi enam ei ole nimekirjas.
