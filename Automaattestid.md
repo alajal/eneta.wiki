@@ -1,0 +1,17 @@
+Testide läbiviimiseks kasutasime [Selenium](http://www.seleniumhq.org/) tarkvara.<br>
+Tulenevalt tehnilistest piirangutest, jagasime testid kaheks:
+
+1. **Sisselogitud kasutajaga testid<br>**
+Enne testide käivitamist sisse logida kasutajaga:
+  * user: eneta.tester@gmail.com
+  * passwd: 9OfqZ1O68xqixgwiafWf<br>
+Tuleks alla laadida testid automaattestide [kataloogist](https://github.com/alajal/eneta/tree/master/tests/auto_test).
+
+  **Lin_verify_username_name**<br>
+Kontrollime, kas _profiili_ lehel kuvatakse õigest kasutajanimi ning nimi.
+
+  **Lin_add_news**<br>
+Lisame testkasutajaga uudise ning kontrollime, kas see uudis kuvatakse õigete parameetritega pealehel. Seejärel kustutame ning kontrollime, kas kustutatud.
+
+  **Lin_news_statistics**<br>
+Lisame testkasutajaga kaks uudist ning kontrollime, kas uudiste statistika lehel kuvatakse see õigesti.
