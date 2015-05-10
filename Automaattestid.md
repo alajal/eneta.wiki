@@ -1,4 +1,4 @@
-Testide läbiviimiseks kasutasime [Selenium](http://www.seleniumhq.org/) tarkvara.<br>
+Testide läbiviimiseks kasutasime [Selenium IDE](http://www.seleniumhq.org/) tarkvara.<br>
 Tulenevalt tehnilistest piirangutest, jagasime testid kaheks:
 
 1. **Sisselogitud kasutajaga testid<br>**
