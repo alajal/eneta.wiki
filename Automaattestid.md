@@ -1,4 +1,5 @@
 Testide läbiviimiseks kasutasime [Selenium IDE](http://www.seleniumhq.org/) tarkvara.<br>
+Kõikide testide järel taastatakse esialgne olukord - vähemasti eeldusel, et testid õnnestuvad.
 Tulenevalt tehnilistest piirangutest, jagasime testid kaheks:
 
 1. **Sisselogitud kasutajaga testid<br>**
@@ -18,3 +19,6 @@ Lisame testkasutajaga kaks uudist ning kontrollime, kas uudiste statistika lehel
 
   **Lin_add_blog**<br>
 Lisame testkasutajaga blogi "testblog". Veendume, et lisatud blogi kuvatakse blogide nimekirjas. Seejärel kustutame loodud blogi, veendume, et blogi enam ei ole nimekirjas.
+
+  **Lin_add_blogentry**<br>
+Lisame testkasutajaga blogi "testblog". Lisame sellesse blogisse postituse sisuga "test". Navigeerime selle blogi kuvamise peale. Veendume, et kuvatakse postitus sisuga "test". Kustutame postituse, veendume, et seda postitust enam ei eksisteeri.
