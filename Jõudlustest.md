@@ -18,3 +18,8 @@ Eemaldasin _bootstrap.css_, mida otseselt vaja ei ole. Samuti eemaldasin _revers
 ![](https://github.com/alajal/eneta/blob/master/tests/stress_test/test2_users_loadTime.PNG)
 Optimeerimine erilist tulemust ei andnud (küllap erinevaid faile laetakse paralleelselt ning _bootstrap.css_ eemaldamisest kasu ei olnud). Anomaaliad esinesid küll väiksemal määral, aga see võib olla ka juhus.<br>
 Ülejäänud näitajad jäid samuti väga sarnaseks esimese testiga.
+
+## Kõik lehed: 50 kasutajat 5 minuti jooksul
+Lisaks tegime testi, kus iga kasutaja üritab laadida kõik lehed (v.a. õppimiseks) ning seejärel ootab 10 sekundit. Kasutajate lisandumine jäi samaks, kui esimeses testis.<br>
+Tulemus on väga analoogiline - keskmine aeg lihtsalt pikenes, kuna oli vaja mitu lehte laadida. Väikesed anomaaliad endiselt sees, aga vähemasti 50 kasutajaga probleeme ei tundu olevat.
+![test3](https://github.com/alajal/eneta/blob/master/tests/stress_test/test3_users_loadTime.PNG)
