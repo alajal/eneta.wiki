@@ -31,3 +31,7 @@ Laeme pealehe ning veendume, et profiili elemendi all kuvatakse õige veateade.
 
   **Lout_grupid_back**<br>
 Laeme grupid lehe, vajutame erinevate gruppide linkidel ning seejärel _back_ nuppu. Kontrollime, kas kuvatakse oodatud grupid infot. Lisaks kontrollime otselinki ühele konkreetsele grupile. Testib AJAX linke.
+
+  **Lout_blogi_lingid**<br>
+Eeldus, et vähemasit kaks blogi on nimekirjas.<br>
+Laeme blogide lehe, vajutame esimese blogi lingile, kontrollime, kas kuvatakse õige blogi. Vajutame teise blogi lingile, kontrollime uuesti. Seejärel vajutame _back_ nuppu ning kontrollime, kas kuvatakse esimene blogi uuesti.
