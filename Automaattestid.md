@@ -22,3 +22,9 @@ Lisame testkasutajaga blogi "testblog". Veendume, et lisatud blogi kuvatakse blo
 
   **Lin_add_blogentry**<br>
 Lisame testkasutajaga blogi "testblog". Lisame sellesse blogisse postituse sisuga "test". Navigeerime selle blogi kuvamise peale. Veendume, et kuvatakse postitus sisuga "test". Kustutame postituse, veendume, et seda postitust enam ei eksisteeri.
+
+2. **Mitte sisselogitud kasutajaga testid<br>**
+Enne testide jooksutamist veenduda, et poleks sisse logitud. Automaattestide kataloogist laadida _Logged_Out_test_suite_ Selenium IDE'sse.
+
+  **Lout_profile_message**<br>
+Laeme pealehe ning veendume, et profiili elemendi all kuvatakse õige veateade.
