@@ -22,6 +22,10 @@ Lisame testkasutajaga blogi "testblog". Veendume, et lisatud blogi kuvatakse blo
 
   **Lin_add_blogentry**<br>
 Lisame testkasutajaga blogi "testblog". Lisame sellesse blogisse postituse sisuga "test". Navigeerime selle blogi kuvamise peale. Veendume, et kuvatakse postitus sisuga "test". Kustutame postituse, veendume, et seda postitust enam ei eksisteeri.
+  **Lin_add_event**<br>
+Enne testimist veenduda, et ei oleks olemas üritust nimega "Proov1". Navigeerime ürituste menüü valikusse. Valime "Sisesta üritusi". Loome uue ürituse, mille submittimisel, suunatakse tagasi ürituste pealehele ning uut lisatud uudist on näha kõikide uudiste all. 
+  **Lin_change_event**<br>
+Enne testimist veenduda, et ei oleks olemas üritust nimega "peo_proov" ja "peo_proov_muudetud". Lisame uue ürituse. Näeme uut üritust nimega "peo_proov" ürituste pealehel. Muudame antud ürituse nime, selleks vajutame lingile "Muuda üritust". Muudame pealkirjaks "peo_proov_muudetud", submittimisel on näha muudetud pealkirjaga uudist.
 
 2. **Mitte sisselogitud kasutajaga testid<br>**
 Enne testide jooksutamist veenduda, et poleks sisse logitud. Automaattestide kataloogist laadida _Logged_Out_test_suite_ Selenium IDE'sse.
