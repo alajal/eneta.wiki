@@ -28,3 +28,6 @@ Enne testide jooksutamist veenduda, et poleks sisse logitud. Automaattestide kat
 
   **Lout_profile_message**<br>
 Laeme pealehe ning veendume, et profiili elemendi all kuvatakse õige veateade.
+
+  **Lout_grupid_back**<br>
+Laeme grupid lehe, vajutame erinevate gruppide linkidel ning seejärel _back_ nuppu. Kontrollime, kas kuvatakse oodatud grupid infot. Lisaks kontrollime otselinki ühele konkreetsele grupile. Testib AJAX linke.
