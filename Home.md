@@ -18,3 +18,4 @@ Esialgne plaan on kasutada: HTML, CSS, Javascript, PHP, MySQL<br>
 * [[Etapp 4]]
 * [[Etapp 5]]
 * [[Etapp 6]]
+* [[Etapp 7]]
