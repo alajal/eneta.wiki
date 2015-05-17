@@ -7,3 +7,5 @@
 6. Põhifunktsionaalsus töötab ka Javascriptita
 
 
+#### Muud:
+* Grupid lehe info/html on võetud eneta.ee lehelt
