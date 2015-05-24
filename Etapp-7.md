@@ -8,16 +8,15 @@
 
 #### Lõpus kontrollitavad:
 1. Sobivad veebilehitsejad
-    Kindlasti töötab Chrome, Firefox 38, IE 11 + Android browser. Üldiselt peaks töötama enamike browseritega alates IE9'st, aga testinud ei ole.
+  * Kindlasti töötab Chrome, Firefox 38, IE 11 + Android browser. Üldiselt peaks töötama enamike browseritega alates IE9'st, aga testinud ei ole.
 2. Aknasuuruste tugi(http://browsershots.org/)
-    NB! ÜLE VAADATA
+  * Eraldi css layout/font-size defineeritud kui seadme/akna laius on < 600px
 3. Veebilehitseja edasi-tagasi nuppude tugi
-    Töötab
+  * Töötab
 4. POST, GET, PUT, HEAD jt. käskude korrektne kasutamine & URI-de korrektne kasutamine
-    Andmete lisamiseks/muutmiseks andmebaasi/serverisse on kasutatud POST, andmete küsimiseks GET.
-    NB! Üle vaadata AJAX päringud!
+  * Andmete lisamiseks/muutmiseks andmebaasi/serverisse on kasutatud POST, andmete küsimiseks GET.
 7. Põhifunktsionaalsus töötab ka Javascriptita
-    Uusimaid uudiseid ning üritusi näeb. Üldiselt on küll mitmes kohas kasutatud AJAXit, seega ilma JS'ta leht eriti kasutatav ei ole.
+  * Uusimaid uudiseid ning üritusi näeb. Üldiselt on küll mitmes kohas kasutatud AJAXit, seega ilma JS'ta leht eriti kasutatav ei ole.
 
 
 #### Muud:
