@@ -1,6 +1,6 @@
 #### [Funktsionaalsed nõuded](https://courses.cs.ut.ee/2015/vl/spring/Main/Projekt3):
 1. Kuvada/hallata infot ürituste kohta ning neile registreeruda - OK
-2. Üritusele failide lisamine - NOT OK
+2. Üritusele failide lisamine - NOT OK, aga kuna ürituse sisuks võib olla suvaline HTML, siis saab kergesti linkida kuskil välises serveris asuvaid faile, embeddida Youtube video vms
 3. Kuvada erinevate kommuunide/gruppide infot - OK
 4. Blogimise funktsionaalsus - OK
 5. Uudiste haldamine - OK
