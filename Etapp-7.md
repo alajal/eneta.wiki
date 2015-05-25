@@ -18,6 +18,7 @@
 7. Põhifunktsionaalsus töötab ka Javascriptita
   * Uusimaid uudiseid ning üritusi näeb. Üldiselt on küll mitmes kohas kasutatud AJAXit, seega ilma JS'ta leht eriti kasutatav ei ole.
 
+Koodi seis: https://github.com/alajal/eneta/releases/tag/etapp_7
 
 #### Muud:
 * Grupid lehe info/html on võetud eneta.ee lehelt
